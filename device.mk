@@ -33,6 +33,8 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/media/media_codecs_c2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_c2.xml
 
 # Overlays
+DEVICE_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay
+
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
     LineageApertureAppDevice \
