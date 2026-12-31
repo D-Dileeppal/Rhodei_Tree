@@ -10,3 +10,6 @@ ro.mot.build.customerid=global
 
 # NFC
 ro.nfc.port=I2C
+
+# Lunaris maintainer
+ro.lunaris.maintainer=Dileep Pal
