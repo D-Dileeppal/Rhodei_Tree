@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lunaris_device_message">Motorola Moto G62 5G (rhodei)</string>
+    <string name="lunaris_processor_code_message">Qualcomm Snapdragon 695 5G</string>
+    <string name="lunaris_battery_type_message">5000 mAh</string>
+    <string name="lunaris_screen_message">6.5-inch FHD+ IPS LCD, 120 Hz</string>
+</resources>
