@@ -35,3 +35,9 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="rhodei_g-user 13 T1SSIS33.1-75-7-16 3686b-585454 release-keys" \
     BuildFingerprint=motorola/rhodei_g/rhodei:13/T1SSIS33.1-75-7-16/3686b-585454:user/release-keys \
     DeviceProduct=rhodei_g
+
+# Re-apply the Rhodei audio-effects config after all inherited products so a
+# generic vendor audio_effects.xml cannot replace the Dolby DAP proxy mapping.
+PRODUCT_COPY_FILES := $(filter-out %:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml,$(PRODUCT_COPY_FILES))
+PRODUCT_COPY_FILES += \
+    device/motorola/rhodei/audio/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml
